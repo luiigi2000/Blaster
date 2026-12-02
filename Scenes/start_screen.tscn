@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://cfj66g0ksexaa"]
+
+[ext_resource type="Script" uid="uid://yq83007ide58" path="res://Scenes/start_screen.gd" id="1_ainjc"]
+[ext_resource type="Texture2D" uid="uid://cl80b58da4top" path="res://Assets/space2.jpg" id="2_60ddj"]
+
+[node name="start_screen" type="Node2D" unique_id=999701009]
+script = ExtResource("1_ainjc")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1280159718]
+texture_filter = 1
+position = Vector2(572.99994, 326.50003)
+scale = Vector2(1.5582656, 1.7642276)
+texture = ExtResource("2_60ddj")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=2115084976]
+custom_minimum_size = Vector2(500, 0)
+offset_left = 301.0
+offset_top = 162.0
+offset_right = 801.0
+offset_bottom = 245.0
+theme_override_font_sizes/normal_font_size = 60
+bbcode_enabled = true
+text = "Blaster"
+fit_content = true
+scroll_active = false
+horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=50606600]
+offset_left = 521.0
+offset_top = 260.0
+offset_right = 587.0
+offset_bottom = 291.0
+text = "Play"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

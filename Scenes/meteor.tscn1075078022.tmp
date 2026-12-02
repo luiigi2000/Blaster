@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dfrlm3eho0ofp"]
+
+[ext_resource type="Script" uid="uid://bvv5fhgj5mbrn" path="res://Scripts/meteor.gd" id="1_xunib"]
+[ext_resource type="Texture2D" uid="uid://4lfxh6nq47jw" path="res://Assets/space_background_pack/space_background_pack/Assets/Blue Version/layered/asteroid-1.png" id="2_cuc0a"]
+[ext_resource type="Texture2D" uid="uid://ce2ux72hrpt6k" path="res://Assets/space_background_pack/space_background_pack/Assets/Blue Version/layered/asteroid-2.png" id="3_yfp5j"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xunib"]
+size = Vector2(18, 14)
+
+[node name="Meteor" type="Area2D" unique_id=75865550 groups=["meteor"]]
+script = ExtResource("1_xunib")
+meshes = Array[Texture2D]([ExtResource("2_cuc0a"), ExtResource("3_yfp5j")])
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=300134441]
+texture = ExtResource("2_cuc0a")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1284124224]
+shape = SubResource("RectangleShape2D_xunib")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

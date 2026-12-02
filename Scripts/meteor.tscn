@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bfhuqrbbm1yy8"]
+
+[ext_resource type="Script" uid="uid://bvv5fhgj5mbrn" path="res://Scripts/meteor.gd" id="1_n51xl"]
+
+[node name="Meteor" type="Area2D" unique_id=75865550]
+script = ExtResource("1_n51xl")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=300134441]

@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://c0fmq4gpyiv1s"]
+
+[ext_resource type="Script" uid="uid://cgfbworvcw24s" path="res://Scripts/bullet.gd" id="1_oduel"]
+[ext_resource type="Texture2D" uid="uid://bv25o33y5yuhu" path="res://Assets/Foozle_2DS0011_Void_MainShip/Main ship weapons/PNGs/Main ship weapon - Projectile - Rocket.png" id="2_ycag2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6afsh"]
+atlas = ExtResource("2_ycag2")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_odot3"]
+atlas = ExtResource("2_ycag2")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t8o6v"]
+atlas = ExtResource("2_ycag2")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qttmj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6afsh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_odot3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t8o6v")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xjght"]
+
+[node name="Bullet" type="Area2D" unique_id=1868563301 groups=["weapon"]]
+script = ExtResource("1_oduel")
+SPEED = 400.0
+
+[node name="Rocket" type="AnimatedSprite2D" parent="." unique_id=1807590750]
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_qttmj")
+autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2123898621]
+shape = SubResource("RectangleShape2D_xjght")

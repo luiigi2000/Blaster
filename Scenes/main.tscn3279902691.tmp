@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://x02k8auqb4tt"]
+
+[ext_resource type="Script" uid="uid://dxf5jpsvbd1fo" path="res://Scripts/main.gd" id="1_8gbba"]
+[ext_resource type="PackedScene" uid="uid://da7wsthm1crwy" path="res://Scenes/Player.tscn" id="1_jjgbg"]
+[ext_resource type="Texture2D" uid="uid://cl80b58da4top" path="res://Assets/space2.jpg" id="2_bo1nx"]
+
+[node name="main" type="Node2D" unique_id=726071450 groups=["main"]]
+script = ExtResource("1_8gbba")
+
+[node name="Player" parent="." unique_id=2118746957 instance=ExtResource("1_jjgbg")]
+position = Vector2(354, 204)
+SPEED = 200.0
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1002902782]
+texture_filter = 1
+position = Vector2(572.99994, 326.50003)
+scale = Vector2(1.5582656, 1.7642276)
+texture = ExtResource("2_bo1nx")
